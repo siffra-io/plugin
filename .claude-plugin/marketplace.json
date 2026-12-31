@@ -1,0 +1,15 @@
+{
+  "name": "siffra",
+  "owner": {
+    "name": "Uyar Design AB"
+  },
+  "description": "The Siffra plugin",
+  "plugins": [
+    {
+      "name": "siffra",
+      "source": "./siffra",
+      "description": "Lets your AI work in the workbook that is open in Siffra on this computer. Needs the Siffra app.",
+      "license": "MIT"
+    }
+  ]
+}
